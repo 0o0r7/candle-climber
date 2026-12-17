@@ -84,6 +84,7 @@ async function main(): Promise<number> {
     mkdirSync(out, { recursive: true });
     const checks: Check[] = [];
     const consoleErrors: string[] = [];
+    const http403: Array<{ host: string; resourceType: string }> = [];
     const report: Record<string, unknown> = {
       stamp: STAMP, label: prof.label, url: GAME_URL,
       viewport: `${prof.width}x${prof.height}`, touch: prof.touch, ua: prof.ua,
@@ -109,6 +110,13 @@ async function main(): Promise<number> {
       const page = await context.newPage();
       page.on("console", (m) => { if (m.type() === "error") consoleErrors.push(m.text().slice(0, 200)); });
       page.on("pageerror", (e) => consoleErrors.push(`pageerror: ${String(e).slice(0, 200)}`));
+      page.on("response", (response) => {
+        if (response.status() !== 403 || http403.length >= 20) return;
+        // Log only the hostname: paths, query strings and fragments can contain secrets.
+        const entry = { host: new URL(response.url()).hostname, resourceType: response.request().resourceType() };
+        http403.push(entry);
+        console.log(`  [HTTP 403] ${prof.label} :: ${entry.host} (${entry.resourceType})`);
+      });
 
       await page.goto(GAME_URL, { waitUntil: "domcontentloaded", timeout: 60_000 });
       // App-hydration signal FIRST: the entry card renders only after the
@@ -346,6 +354,7 @@ async function main(): Promise<number> {
       if (context) await context.close().catch(() => {});
     }
 
+    report["http_403"] = http403;
     report["checks"] = checks;
     report["pass"] = checks.length > 0 && checks.every((c) => c.ok);
     reports.push(report);
