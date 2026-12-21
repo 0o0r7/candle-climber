@@ -6,36 +6,13 @@ match the owner's link lists); generic download names (`Image(N).png`) got seman
 originals preserved in the mapping below. Trailer duplicates of these bytes live in
 `public/media/` (servable) and `docs/assets/x-launch/` (kit) — git stores identical blobs once.
 
-## Mascot poses (`assets/mascot/`) — 1024x1024 transparent PNGs
+## Mascot poses (removed)
 
-| Repo file | Pose | Size | Original name |
-|---|---|---|---|
-| `mascot-action-with-baby.png` | push-off pose carrying the baby companion | 679 KB | `mascot action with baby.png` |
-| `mascot-action.png` | mid-jump push-off pose | 850 KB | `mascot action.png` |
-| `mascot-confused.png` | puzzled head-tilt pose | 923 KB | `mascot confused.png` |
-| `mascot-crouching.png` | crouch/charge pose | 875 KB | `mascot crouching.png` |
-| `mascot-dancing.png` | dance loop pose | 744 KB | `mascot dancing.png` |
-| `mascot-excited-with-baby.png` | excitement pose with baby companion | 730 KB | `mascot excited with baby.png` |
-| `mascot-excited.png` | arms-up excitement pose | 904 KB | `mascot excited.png` |
-| `mascot-falling.png` | free-fall (liquidation) pose | 1004 KB | `mascot falling.png` |
-| `mascot-greeting.png` | hello-wave pose | 868 KB | `mascot greeting.png` |
-| `mascot-idle-with-baby.png` | idle pose with baby companion | 695 KB | `mascot idle with baby.png` |
-| `mascot-idle.png` | standing idle pose | 401 KB | `mascot idle.png` |
-| `mascot-looking-up.png` | gaze-up pose | 893 KB | `mascot looking up.png` |
-| `mascot-pointing.png` | pointing gesture pose | 958 KB | `mascot pointing.png` |
-| `mascot-presenting-with-baby.png` | presenter pose with baby companion | 803 KB | `mascot presenting with baby.png` |
-| `mascot-presenting.png` | presenter pose (arm out) | 711 KB | `mascot presenting.png` |
-| `mascot-pushing.png` | push/effort pose | 852 KB | `mascot pushing.png` |
-| `mascot-running.png` | run cycle pose | 888 KB | `mascot running.png` |
-| `mascot-sad.png` | slumped sad pose | 801 KB | `mascot sad.png` |
-| `mascot-shrugging.png` | shrug pose | 730 KB | `mascot shrugging.png` |
-| `mascot-side-profile.png` | side-profile turn | 782 KB | `mascot side profile.png` |
-| `mascot-sitting-wave.png` | seated wave pose | 905 KB | `mascot sitting wave.png` |
-| `mascot-stretching.png` | stretch/warm-up pose | 953 KB | `mascot stretching.png` |
-| `mascot-surprised.png` | startle pose | 836 KB | `mascot surprised.png` |
-| `mascot-thinking.png` | chin-stroke thinking pose | 891 KB | `mascot thinking.png` |
-| `mascot-thumbs-up.png` | approval gesture pose | 845 KB | `mascot thumbs up.png` |
-| `mascot-victory.png` | win/celebration pose | 798 KB | `mascot victory.png` |
+The 26 archive PNGs that used to live in `assets/mascot/` were RGB (no alpha, checkerboard
+baked into the pixels) and are superseded by the owner-approved Visual DNA pack:
+see [`assets/mascot/dna-pack/`](../mascot/dna-pack/README-FA.md) (Profile `OWNER-REBRIEF-A`).
+The archive files were removed from the repo on 2026-12-21 to resolve mascot-identity
+contradictions and reduce repo size; the DNA pack manifest records their original names.
 
 ## Branding & key art (`assets/branding/`)
 

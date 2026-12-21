@@ -15,7 +15,8 @@
 | Game design + technical plan | [`GAME_DESIGN.md`](GAME_DESIGN.md) |
 | The Death Card NFT: contract, metadata, immutability caveats | [`DEATHCARD-NFT-TESTNET-NOTE.md`](DEATHCARD-NFT-TESTNET-NOTE.md) |
 | Zero-cost infrastructure map | [`INFRASTRUCTURE.md`](INFRASTRUCTURE.md) |
-| Visual system and asset pipeline | [`ART-DIRECTION.md`](ART-DIRECTION.md) · [`ART_PROMPTS_V2.md`](ART_PROMPTS_V2.md) |
+| Visual system and asset pipeline | [`ART-DIRECTION.md`](ART-DIRECTION.md) |
+| Mascot identity — canonical Visual DNA pack (Profile `OWNER-REBRIEF-A`) | [`assets/mascot/dna-pack/README-FA.md`](../assets/mascot/dna-pack/README-FA.md) · [`CANDLE-CLIMBER-VISUAL-DNA-MASTER-FA.md`](../assets/mascot/dna-pack/CANDLE-CLIMBER-VISUAL-DNA-MASTER-FA.md) |
 | Retired layers and why they stay retired | [`RETIRED-FEATURES.md`](RETIRED-FEATURES.md) |
 | Input/UX research behind the engine feel | [`PLATFORMER-UX-RESEARCH.md`](PLATFORMER-UX-RESEARCH.md) |
 | Review gates for every PR | [`PR-CHECKLIST.md`](PR-CHECKLIST.md) |

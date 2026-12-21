@@ -196,7 +196,7 @@ Play locally at `http://localhost:3000/play`. Every external integration
 | [FEEDS](docs/FEEDS.md) · [TRUTH-TABLE](docs/TRUTH-TABLE.md) | registered feeds · claim-by-claim honesty audit |
 | [ROBINHOOD-CHAIN-INTEGRATION](docs/ROBINHOOD-CHAIN-INTEGRATION.md) | raw `eth_call` evidence for every chain read |
 | [DEATHCARD-NFT-TESTNET-NOTE](docs/DEATHCARD-NFT-TESTNET-NOTE.md) | NFT contract, metadata, immutability caveats |
-| [ART-DIRECTION](docs/ART-DIRECTION.md) · [ART_PROMPTS_V2](docs/ART_PROMPTS_V2.md) | visual system and asset pipeline |
+| [ART-DIRECTION](docs/ART-DIRECTION.md) · [Mascot DNA pack](assets/mascot/dna-pack/README-FA.md) | visual system, canonical mascot identity and asset pipeline |
 | [PLATFORMER-UX-RESEARCH](docs/PLATFORMER-UX-RESEARCH.md) | input/UX research behind the engine feel |
 | [RETIRED-FEATURES](docs/RETIRED-FEATURES.md) | decisions ledger — retired layers and why they stay retired |
 | [PR-CHECKLIST](docs/PR-CHECKLIST.md) | review gates |
