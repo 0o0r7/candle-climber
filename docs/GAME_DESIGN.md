@@ -110,11 +110,14 @@ fallback= synthetic candle generator driven by the same seed (weekends/gaps)
 - Palette: bg `#101214`, card `#16191C`, hairline `#24282C`, brand lime `#CCFF00`,
   up-green `#5BD08A`, down-coral `#E07856` (never pure red), accent purple `#6A63C8`.
 - Type: Clash Display (display) · JetBrains Mono (numbers) · Instrument Sans (UI).
-- Character: "Wick" — our own chunky blockbot with glowing lime square glasses.
-  Platform character language respected, zero IP copying.
-  ⚠️ PARKED (owner order): V2 character-identity work is on hold until the owner
-  re-briefs the character intent; the procedural blockbot ships as the zero-coupling
-  gameplay placeholder meanwhile. See the internal audit ledger (private archive).
+- Character: "Wick" — canonical mascot identity is the owner-approved Visual DNA
+  pack, Profile `OWNER-REBRIEF-A` (cream/sand shell blockbot, teal faceplate, dark
+  towers with lime stripes, orange/brown backpack and small companion):
+  [`assets/mascot/dna-pack/`](../assets/mascot/dna-pack/README-FA.md). That pack is
+  the single source of truth for mascot design; the legacy V1 prompt doc and the
+  retired V2 wax-creature identity are removed (see `docs/RETIRED-FEATURES.md`).
+  The in-game canvas player stays the procedural renderer (profile C in the DNA
+  pack) — gameplay code is untouched by the mascot canon.
   ⚠️ RETIRED LAYER (owner directive 2026-10-15, EXECUTED same day): the P3.11–P3.14
   character-SELECTION UX was removed from the product — do not re-expose, rebuild,
   or grow it. Full record + binding rules: docs/RETIRED-FEATURES.md (R-1). The

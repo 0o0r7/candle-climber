@@ -3,7 +3,10 @@
 > Written 2026-09-30. Extends — never replaces — the locked design system of the
 > original project plan §2
 > (palette `#101214`/`#CCFF00`/`#5BD08A`/`#E07856`/`#6A63C8`, Clash Display / JetBrains
-> Mono / Instrument Sans, mascot **Wick** the blockbot). Companion docs:
+> Mono / Instrument Sans, mascot **Wick**). Mascot identity canon is the
+> owner-approved Visual DNA pack, Profile `OWNER-REBRIEF-A`
+> ([`assets/mascot/dna-pack/`](../assets/mascot/dna-pack/README-FA.md)); this doc
+> covers the candlestick world, not character identity. Companion docs:
 > the internal growth strategy (private archive).
 > Chat language FA · Doc language EN.
 
@@ -62,7 +65,8 @@ longer history — no other game on the launchpad has a background that is also 
 
 ## 5. Character & juice (what "alive" is made of)
 
-- Wick (blockbot) stays the procedural in-game renderer; personality comes from motion:
+- The in-game canvas player stays the procedural renderer (DNA pack profile C — not the
+  marketing mascot identity); personality comes from motion:
   squash/stretch on jump/land, run-lean, cape/scarf strip (cheap cloth, big life).
 - Death = shatter into candle-colored shards + slow-mo (already shipped) + corpse-sprite
   spawn (feeds H3 Wreckage).

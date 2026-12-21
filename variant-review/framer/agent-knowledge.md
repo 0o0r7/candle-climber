@@ -38,7 +38,7 @@ This sandbox file remains the fuller internal version (IDs, session details).
   - Death Card example: assets/branding/candle-climber-120.png (historical score 120 — NEVER present as live data)
   - Duo: assets/branding/duo-bull-and-hare-ascent.png · Logo: assets/branding/logo-c-candle-neon-icon.png
   - Posters: public/media/x-09-trailer-15s-leap-poster.jpg, x-08-…-crumble-poster.jpg, x-10-…-storm-poster.jpg
-  - 26 mascot sheets: assets/mascot/ (multi-pose sheets, NOT isolated cutouts)
+  - Mascot art: assets/mascot/dna-pack/ (canonical Visual DNA pack, Profile OWNER-REBRIEF-A; old 26 archive sheets removed 2026-12-21)
 
 ## C. Hard content constraints (must hold in ALL copy — from agent, confirmed by owner docs)
 1. Play is free and needs no wallet.

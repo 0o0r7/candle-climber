@@ -25,7 +25,7 @@ Breakpoints: Desktop 1200 / Tablet 810 / Phone 390. Grid collapses: rules 4→2�
 
 ## 3. Assets actually embedded
 - Videos (framerusercontent.com/assets): Leap qNxG50HA0gKpuJMfKQbRp8LU6U.mp4 · Crumble 59ABnbB5PDwKlF6Zo4RCqnJ0M.mp4 · Storm fQXLwaKcxl6yix6m5BEbZVZ6QFo.mp4 (agent could NOT playback-verify — user must).
-- Art (raw.githubusercontent.com/0o0r7/candle-climber/main/): assets/branding/keyart-dawn-ascent.png (hero), hero-video-frame-2-victory.png, hero-video-frame-1-chaos.png, candle-climber-120.png (death card example), duo-bull-and-hare-ascent.png, logo-c-candle-neon-icon.png; posters public/media/x-{08,09,10}-trailer-15s-*-poster.jpg; 26 mascot sheets assets/mascot/ (multi-pose sheets, NOT isolated cutouts).
+- Art (raw.githubusercontent.com/0o0r7/candle-climber/main/): assets/branding/keyart-dawn-ascent.png (hero), hero-video-frame-2-victory.png, hero-video-frame-1-chaos.png, candle-climber-120.png (death card example), duo-bull-and-hare-ascent.png, logo-c-candle-neon-icon.png; posters public/media/x-{08,09,10}-trailer-15s-*-poster.jpg; mascot art assets/mascot/dna-pack/ (canonical Visual DNA pack, Profile OWNER-REBRIEF-A; old 26 archive sheets removed 2026-12-21).
 - Gameplay diagrams built from frames: candle Wick/Body/Offset compositions + small dark blockbot with lime visor.
 
 ## 4. Agent's hard copy constraints (9 rules, all copy must hold)

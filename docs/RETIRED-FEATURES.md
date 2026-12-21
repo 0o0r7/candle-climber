@@ -60,3 +60,37 @@ something is removed while it is still reachable).
 4. Do **not** delete the registry/sprites — they are load-bearing for the
    rival bot's skins, the ghost/champion names, and the project's mascot art
    (incl. the death-card NFT image brand).
+
+---
+
+## R-2 · Legacy mascot identity docs and archive PNGs (superseded by the Visual DNA pack)
+
+**Status: RETIRED — EXECUTED 2026-12-21. Canonical mascot identity is the
+owner-approved Visual DNA pack (Profile `OWNER-REBRIEF-A`) at
+`assets/mascot/dna-pack/`.**
+
+### What changed
+
+- Removed `docs/ART_PROMPTS_V2.md` — it declared a wax-creature "V2" identity as the
+  single source of truth and V1 as retired; the owner re-brief approved Profile A
+  (cream/sand blockbot, teal faceplate, dark towers with lime stripes, orange/brown
+  backpack + small companion), so the V2 document contradicted canon.
+- Removed `docs/ART_PROMPTS.md` — legacy V1 blockbot prompt doc (lime body / square
+  glasses) whose details differ from Profile A and which had no remaining references.
+- Removed the 26 archive PNGs under `assets/mascot/` — 1024×1024 RGB without alpha
+  (checkerboard baked into pixels; several are multi-pose collages). Their original
+  names are recorded in the DNA pack's `official-mascot-manifest.json`.
+- Added the approved pack at `assets/mascot/dna-pack/` (README-FA, master DNA doc,
+  agent lock prompt, QA gate, manifest, research notes, character sheets, four
+  transparent 1920×1920 poses).
+- Reconciled `docs/GAME_DESIGN.md` §9, `docs/ART-DIRECTION.md`,
+  `docs/FRAMER-VARIANT.md`, `assets/branding/INDEX.md`, `docs/README.md`, `README.md`.
+
+### Rules for future edits (binding)
+
+1. Mascot identity comes **only** from `assets/mascot/dna-pack/` (Profile
+   `OWNER-REBRIEF-A`). Do not reintroduce the V2 wax-creature or legacy V1 prompts.
+2. The in-game canvas player is the procedural renderer (profile C in the DNA pack) —
+   do not change gameplay code to match the marketing mascot.
+3. Archive PNGs are gone on purpose; do not re-commit them (they also carry baked
+   checkerboard, not real transparency).

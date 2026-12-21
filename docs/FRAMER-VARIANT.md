@@ -104,8 +104,9 @@ Base: `https://raw.githubusercontent.com/0o0r7/candle-climber/main/`
 - Logo: `assets/branding/logo-c-candle-neon-icon.png`
 - Trailer posters: `public/media/x-09-trailer-15s-leap-poster.jpg`,
   `x-08-trailer-15s-crumble-poster.jpg`, `x-10-trailer-15s-storm-poster.jpg`
-- Mascot sheets: `assets/mascot/` (26 multi-pose reference sheets — select coherent
-  versions per composition; they are not isolated cutouts)
+- Mascot art: `assets/mascot/dna-pack/` — the owner-approved Visual DNA pack
+  (Profile `OWNER-REBRIEF-A`; clean alpha poses + character sheets). The old 26
+  archive sheets were removed on 2026-12-21 (RGB with baked checkerboard, superseded).
 
 Trailer videos (embedded in Framer, self-hosted by Framer CDN):
 - Leap: `https://framerusercontent.com/assets/qNxG50HA0gKpuJMfKQbRp8LU6U.mp4`

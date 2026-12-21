@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wick Character Sheet — Owner Rebrief A</title>
+<style>
+  :root { color-scheme: dark; --bg:#101214; --card:#16191C; --line:#24282C; --lime:#CCFF00; --up:#5BD08A; --down:#E07856; --violet:#6A63C8; --muted:#A8AFB7; --cream:#F1D6AD; --teal:#10A98E; --orange:#E87913; }
+  * { box-sizing:border-box }
+  html,body { margin:0; width:100%; height:100%; background:transparent; }
+  body { font-family:Arial,Helvetica,sans-serif; color:#F3F4F6; }
+  main { width:2400px; height:1600px; padding:54px; display:grid; grid-template-rows:120px 1fr 190px; gap:28px; background:transparent; }
+  header { display:flex; align-items:center; justify-content:space-between; border-bottom:2px solid var(--line); padding:0 6px 18px; }
+  .eyebrow { font:700 18px/1.2 monospace; letter-spacing:.24em; color:var(--lime); text-transform:uppercase; margin-bottom:10px; }
+  h1 { margin:0; font-size:54px; letter-spacing:.08em; line-height:1; }
+  .subtitle { margin-top:10px; color:var(--muted); font:18px/1.4 monospace; letter-spacing:.04em; }
+  .status { border:1px solid rgba(204,255,0,.45); border-radius:999px; color:var(--lime); padding:14px 20px; font:700 16px/1 monospace; letter-spacing:.12em; }
+  .content { display:grid; grid-template-columns: 1.15fr 1.25fr .88fr; gap:24px; min-height:0; }
+  .panel { border:1px solid var(--line); border-radius:22px; background:rgba(16,18,20,.93); padding:22px; min-height:0; overflow:hidden; }
+  .panel-title { color:var(--lime); font:700 16px/1 monospace; letter-spacing:.18em; text-transform:uppercase; margin:0 0 18px; }
+  .hero-wrap { height:calc(100% - 38px); display:flex; align-items:center; justify-content:center; border-radius:16px; background:radial-gradient(ellipse at 50% 45%, rgba(91,208,138,.13), transparent 60%); }
+  .hero { width:100%; height:100%; object-fit:contain; }
+  .turnaround-wrap { height:calc(100% - 36px); display:flex; align-items:center; justify-content:center; }
+  .turnaround { width:100%; height:100%; object-fit:contain; }
+  .side { display:grid; grid-template-rows:1.05fr .85fr; gap:18px; min-height:0; }
+  .pose-card { border:1px solid var(--line); border-radius:18px; background:rgba(16,18,20,.93); padding:18px; min-height:0; display:grid; grid-template-rows:auto 1fr; overflow:hidden; }
+  .pose-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+  .pose-head b { color:#fff; font:700 15px/1 monospace; letter-spacing:.12em; }
+  .pose-head span { color:var(--muted); font:12px/1 monospace; }
+  .pose-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; min-height:0; }
+  .pose { width:100%; height:100%; object-fit:contain; min-height:0; }
+  .locks { display:grid; grid-template-columns:1fr 1fr; gap:8px 12px; align-content:start; }
+  .lock { padding:10px 12px; background:rgba(255,255,255,.025); border:1px solid rgba(255,255,255,.055); border-radius:10px; color:#E6E8EA; font:14px/1.25 Arial,sans-serif; }
+  .lock em { font-style:normal; color:var(--lime); font-family:monospace; font-weight:700; }
+  .palette { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:18px; }
+  .swatch { border:1px solid rgba(255,255,255,.12); border-radius:12px; overflow:hidden; background:var(--card); }
+  .chip { height:40px; }
+  .swatch small { display:block; padding:8px 9px 9px; color:#D7DBDF; font:11px/1.25 monospace; }
+  footer { display:grid; grid-template-columns:1.3fr 1fr; gap:24px; align-items:stretch; }
+  .foot-panel { border:1px solid var(--line); border-radius:18px; background:rgba(16,18,20,.93); padding:18px 22px; }
+  .foot-panel h2 { color:var(--lime); font:700 14px/1 monospace; letter-spacing:.16em; margin:0 0 12px; }
+  .foot-panel p { color:#D5D9DE; font:14px/1.5 Arial,sans-serif; margin:0; }
+  .meaning { display:flex; gap:12px; margin-top:12px; }
+  .meaning span { border-radius:10px; padding:8px 12px; font:700 12px/1 monospace; letter-spacing:.04em; }
+  .green { background:rgba(91,208,138,.14); color:var(--up); border:1px solid rgba(91,208,138,.32); }
+  .coral { background:rgba(224,120,86,.14); color:var(--down); border:1px solid rgba(224,120,86,.32); }
+  .version { color:var(--muted)!important; font:12px/1.5 monospace!important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">Candle Climber · Character Identity</div>
+      <h1>WICK</h1>
+      <div class="subtitle">OWNER-REBRIEF-A · BLOCKBOT TOY EXPLORER · MASTER REFERENCE</div>
+    </div>
+    <div class="status">PROFILE A · OWNER-SELECTED</div>
+  </header>
+  <section class="content">
+    <article class="panel">
+      <h2 class="panel-title">01 / Hero silhouette</h2>
+      <div class="hero-wrap"><img class="hero" src="wick-pose-hero-wave.png" alt="Wick standing and waving with companion"></div>
+    </article>
+    <article class="panel">
+      <h2 class="panel-title">02 / Turnaround reference</h2>
+      <div class="turnaround-wrap"><img class="turnaround" src="wick-character-sheet.png" alt="Wick front, side, rear and companion views"></div>
+    </article>
+    <div class="side">
+      <article class="pose-card">
+        <div class="pose-head"><b>03 / ACTION STATES</b><span>same identity · pose changes only</span></div>
+        <div class="pose-grid">
+          <img class="pose" src="wick-pose-action-climb.png" alt="Wick climbing upward on a green platform">
+          <img class="pose" src="wick-pose-victory.png" alt="Wick in a victory pose">
+        </div>
+      </article>
+      <article class="pose-card">
+        <div class="pose-head"><b>04 / DANGER STATE</b><span>coral signals falling / danger</span></div>
+        <img class="pose" src="wick-pose-falling.png" alt="Wick falling with coral danger fragments">
+      </article>
+    </div>
+  </section>
+  <footer>
+    <section class="foot-panel">
+      <h2>IDENTITY LOCKS · NEVER DRIFT</h2>
+      <div class="locks">
+        <div class="lock"><em>FORM</em> · oversized square head, beveled cuboids, visible seams</div>
+        <div class="lock"><em>SHELL</em> · warm cream / sand, not white or grey</div>
+        <div class="lock"><em>FACE</em> · broad teal-green faceplate, black square eyes, minimal dark mouth</div>
+        <div class="lock"><em>HEAD</em> · twin dark towers with bright lime bands</div>
+        <div class="lock"><em>GEAR</em> · modular orange-brown backpack</div>
+        <div class="lock"><em>COMPANION</em> · tiny matching blockbot, visible when framing allows</div>
+      </div>
+    </section>
+    <section class="foot-panel">
+      <h2>PRODUCT COLOR SEMANTICS</h2>
+      <div class="palette">
+        <div class="swatch"><div class="chip" style="background:#101214"></div><small>SURFACE<br>#101214</small></div>
+        <div class="swatch"><div class="chip" style="background:#CCFF00"></div><small>LIME ACCENT<br>#CCFF00</small></div>
+        <div class="swatch"><div class="chip" style="background:#5BD08A"></div><small>UP / SAFE<br>#5BD08A</small></div>
+        <div class="swatch"><div class="chip" style="background:#E07856"></div><small>DOWN / DANGER<br>#E07856</small></div>
+      </div>
+      <div class="meaning"><span class="green">GREEN = UP / SAFE</span><span class="coral">CORAL = DOWN / DANGER</span></div>
+      <p class="version" style="margin-top:12px">AI concept art · owner-selected profile for this package · repository docs not yet reconciled</p>
+    </section>
+  </footer>
+</main>
+</body>
+</html>

@@ -22,7 +22,7 @@ D = {
     "01M644BHF8FATDHH5MBAFQACJ7/B-PypSdhDUCZQ2iA6O2AY.jpg": "Poster #11 — dark multi-panel comic strip (vertical)",
     "01M644BHF8FATDHH5MBAFQACJ7/wiAugAkpecfPVnlK_Vonx.jpg": "Poster #12 — “DEATH CARD SPECIAL” comic ★ SELECTED HERO POSTER",
     "01M644BHF8FATDHH5MBAFQACJ7/j3dFcbjLbQhjUNd2Kc0r8.jpg": "Poster #13 — “The Wick Protocol” comic page",
-    "AoZDx5HwiZwLKOmuNctFx/z12g1KZlbHnYpqx7UV4De.jpg": "Wick mascot P2 character sheet v1 — green candle creature turnaround (front/side/back) + LIQUIDATED state (burnt, cracked, ember eyes, smoke wick). Matches docs/ART_PROMPTS_V2.md P2 spec (#1E4D33 body, #CCFF00 eyes).",
+    "AoZDx5HwiZwLKOmuNctFx/z12g1KZlbHnYpqx7UV4De.jpg": "Legacy Wick V2 wax-creature character sheet v1 (retired identity — canonical mascot is the DNA pack at assets/mascot/dna-pack/, Profile OWNER-REBRIEF-A).",
     # ---- Mascot model sheets (26) ----
     "01M4QX9H0F3H1GJPV6H950YYM9/-36ZinkZSespBarQX6T2k.jpg": "Model sheet — jump/fly poses + expression heads row",
     "01M4QX9H0F3H1GJPV6H950YYM9/-DSFMKcSt60YAYZ7LhPXK.jpg": "Single hero jump pose (green/orange accents)",

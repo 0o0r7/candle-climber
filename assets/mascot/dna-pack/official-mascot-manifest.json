@@ -1,0 +1,446 @@
+{
+  "project": "Candle Climber",
+  "repository": "https://github.com/0o0r7/candle-climber",
+  "branch": "main",
+  "observed_commit": "924c56ad2969652dab2e1e033e992f045844972c",
+  "selected_profile_for_this_package": "OWNER-REBRIEF-A",
+  "approval_state": "owner-rebrief-approved-for-this-package; repository-docs-not-reconciled",
+  "observed_total_png": 26,
+  "inspection_summary": {
+    "all_images_dimensions_px": "1024x1024",
+    "all_images_mode": "RGB",
+    "files_with_alpha_channel": 0,
+    "visual_background_observation": "checkerboard is baked into sampled/overview asset pixels; do not assume real transparency from the PNG extension",
+    "composition_observation": "many assets are composite pose/model-sheet collages; inspect each full-size file before using as a single pose"
+  },
+  "identity_conflict": "The user explicitly selected the four-phase blockbot as the profile for this package. The archive appears consistent with a blockbot-style direction, while docs/ART_PROMPTS_V2.md declares a wax-creature V2 and docs/GAME_DESIGN.md has conflicting status notes. The repository itself has not been migrated; this package selection is not a claim that all tracked project sources now agree.",
+  "assets": [
+    {
+      "filename": "mascot-action-with-baby.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-action-with-baby.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Action / user interaction",
+      "context_basis": "Phase 1–4 initial approved mapping; inspect the image before selection.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-action.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-action.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Action / movement",
+      "context_basis": "Role inferred from filename; image is a composite reference, not a standalone cutout.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-confused.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-confused.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Confused expression",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-crouching.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-crouching.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Crouch / low pose",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-dancing.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-dancing.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Dance / celebration",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-excited-with-baby.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-excited-with-baby.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Hero / welcome / excited",
+      "context_basis": "Phase 1–4 initial hero mapping; inspect the image before selection.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-excited.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-excited.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Excited pose",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-falling.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-falling.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Danger / falling / liquidation",
+      "context_basis": "Phase 1–4 initial danger and liquidation mapping; inspect the image before selection.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-greeting.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-greeting.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Greeting / welcome",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-idle-with-baby.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-idle-with-baby.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Safe / idle state",
+      "context_basis": "Phase 1–4 initial safe-state mapping; inspect the image before selection.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-idle.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-idle.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Idle pose",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-looking-up.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-looking-up.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Looking upward / anticipation",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-pointing.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-pointing.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Pointing / instruction",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-presenting-with-baby.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-presenting-with-baby.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Presentation / showcase",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-presenting.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-presenting.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Presentation / showcase",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-pushing.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-pushing.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Pushing / exertion",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-running.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-running.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Running / locomotion",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-sad.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-sad.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Sad / low-mood state",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-shrugging.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-shrugging.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Uncertain / shrugging",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-side-profile.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-side-profile.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Turnaround / side/back reference",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-sitting-wave.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-sitting-wave.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Sitting / greeting",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-stretching.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-stretching.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Stretch / idle action",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-surprised.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-surprised.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Surprised expression",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-thinking.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-thinking.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Thinking expression",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-thumbs-up.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-thumbs-up.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Approval / positive gesture",
+      "context_basis": "Role inferred from filename; verify exact composition before use.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    },
+    {
+      "filename": "mascot-victory.png",
+      "source_url": "https://raw.githubusercontent.com/0o0r7/candle-climber/main/assets/mascot/mascot-victory.png",
+      "dimensions_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "inferred_context": "Victory / celebration / hero",
+      "context_basis": "Phase 1–4 initial hero alternative; inspect the image before selection.",
+      "production_warning": "RGB PNG without alpha; checkerboard appears baked into pixels in visual inspection. Archive images may be multi-pose/model-sheet composites. Use as visual reference only unless a clean owner-approved derivative is produced."
+    }
+  ],
+  "generated_visual_deliverables": [
+    {
+      "filename": "wick-character-sheet-labeled.png",
+      "dimensions_px": [
+        2400,
+        1600
+      ],
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "usage": "Annotated identity board; dark panels are intentional design background, outer canvas has transparency.",
+      "approval": "Concept/reference art; owner-selected Profile A, not final repository canon."
+    },
+    {
+      "filename": "wick-character-sheet.png",
+      "dimensions_px": [
+        2304,
+        1536
+      ],
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "usage": "Transparent multi-view concept reference sheet.",
+      "approval": "Concept/reference art; not a production-accurate modeling turnaround."
+    },
+    {
+      "filename": "wick-pose-hero-wave.png",
+      "dimensions_px": [
+        1920,
+        1920
+      ],
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "usage": "Standalone transparent hero/welcome pose."
+    },
+    {
+      "filename": "wick-pose-action-climb.png",
+      "dimensions_px": [
+        1920,
+        1920
+      ],
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "usage": "Standalone transparent upward/climb pose; green platform signals safe/upward."
+    },
+    {
+      "filename": "wick-pose-victory.png",
+      "dimensions_px": [
+        1920,
+        1920
+      ],
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "usage": "Standalone transparent victory pose."
+    },
+    {
+      "filename": "wick-pose-falling.png",
+      "dimensions_px": [
+        1920,
+        1920
+      ],
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "usage": "Standalone transparent fall/danger pose with coral fragments."
+    }
+  ],
+  "generated_art_qa": "True RGBA transparency verified; visual review passed for concept reference. The character proportions vary slightly between generated views, so treat as concept/reference art until owner approval and repository reconciliation."
+}

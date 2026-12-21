@@ -6,6 +6,9 @@ CDN** (opaque IDs) so every file here matches the link list the owner has; what 
 file shows is documented below, and the full machine-readable mapping (source URL,
 dimensions, bytes, fetch timestamp) lives in [`manifest.json`](manifest.json).
 
+> **Mirror pruned 2026-12-21:** the local image files were removed to reduce repo size;
+> every file is still fetchable from its CDN `source` link in the tables below.
+
 | Batch | Path | Files |
 |---|---|---|
 | Halloween poster set (13) | [`p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7/`](p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7) | see table 1 |
@@ -38,7 +41,7 @@ SPECIAL” is the selected hero poster**.
 
 | File (CDN name) | What it is | Dims | Size | Source |
 |---|---|---|---|---|
-| `z12g1KZlbHnYpqx7UV4De.jpg` | Wick mascot P2 character sheet v1 — green candle creature turnaround (front/side/back) + LIQUIDATED state (burnt, cracked, ember eyes, smoke wick). Matches docs/ART_PROMPTS_V2.md P2 spec (#1E4D33 body, #CCFF00 eyes). | 2048×2048 | 198 KB | [source](https://cdn.gamma.app/p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/z12g1KZlbHnYpqx7UV4De.jpg) |
+| `z12g1KZlbHnYpqx7UV4De.jpg` | Legacy Wick V2 wax-creature character sheet v1 (retired identity — canonical mascot is the DNA pack at `assets/mascot/dna-pack/`, Profile OWNER-REBRIEF-A). | 2048×2048 | 198 KB | [source](https://cdn.gamma.app/p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/z12g1KZlbHnYpqx7UV4De.jpg) |
 
 ## Table 3 — Mascot model & pose sheets (beige wick-eared mascot, 1024×1024)
 
