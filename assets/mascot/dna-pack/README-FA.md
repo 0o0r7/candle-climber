@@ -24,7 +24,7 @@
 ## شیوهٔ استفاده
 
 1. اسناد مرجع و فایل‌های هنری موردنیاز را به ایجنت بفرستید یا `AGENT-LOCK-PROMPT-EN.md` را به‌همراه master document، manifest و reference PNG مربوطه در prompt همان ایجنت paste کنید.
-2. برای تصاویر هویتی، `PROFILE_ID=OWNER-REBRIEF-A` و وضعیت `owner-rebrief-approved-for-this-package; repository-docs-not-reconciled` را حفظ کنید.
+2. برای تصاویر هویتی، `PROFILE_ID=OWNER-REBRIEF-A` و وضعیت `owner-rebrief-approved-for-this-package; repository-docs-reconciled-2026-12-21` را حفظ کنید.
 3. اگر کار به بازیکن واقعی Canvas داخل بازی مربوط است، صریحاً بگویید فقط رندر موجود را حفظ کند؛ پروفایل بازی با ماسکات marketing یکی نیست.
 4. خروجی PNG شفاف آرشیو را به‌صورت خودکار فرض نکنید. manifest نشان می‌دهد ۲۶ فایل بررسی‌شده 1024×1024 و RGB، بدون کانال آلفا هستند و الگوی شطرنجی در خود تصویر دیده می‌شود.
 5. هر تصویر نهایی را از QA Gate عبور دهید و بعد به‌عنوان `approved` داخل repository/landing page یا Gamma منتشر کنید.

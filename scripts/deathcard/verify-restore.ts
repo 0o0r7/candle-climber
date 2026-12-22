@@ -3,7 +3,7 @@
 // address, then check on-chain state (balance, minter role, contract ownership).
 // Never prints the key itself — only derived facts.
 //
-// Usage: bun /home/z/my-project/scripts/verify-minter-restore.ts
+// Usage: bun scripts/deathcard/verify-restore.ts
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { keccak_256 } from "@noble/hashes/sha3.js";

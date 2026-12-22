@@ -12,10 +12,10 @@ Before designing, generating, editing, integrating, or approving Wick:
 
 1. Read the selected profile identifier and approval status from the task or attached master pack.
 2. Check whether the user explicitly asks for their supplied four-phase brief, the current shipped in-game player, a repository-wide canonical Wick, or a legacy restoration.
-3. For tasks using this package, the owner has explicitly selected **Profile A** by requesting the four supplied phases. Set `PROFILE_ID=OWNER-REBRIEF-A` and `APPROVAL_STATE=owner-rebrief-approved-for-this-package; repository-docs-not-reconciled` unless a later explicit user instruction selects a different profile.
+3. For tasks using this package, the owner has explicitly selected **Profile A** by requesting the four supplied phases. Set `PROFILE_ID=OWNER-REBRIEF-A` and `APPROVAL_STATE=owner-rebrief-approved-for-this-package; repository-docs-reconciled-2026-12-21` unless a later explicit user instruction selects a different profile.
 4. If a new task explicitly asks for a different profile, or the package/approval context is absent and no profile can be identified, stop and ask the owner. Do not guess, blend, or silently reconcile conflicting versions.
 5. If the task concerns the currently shipped Canvas player, inspect the current renderer/version and use Profile C. Do not assume marketing artwork and gameplay placeholder are identical.
-6. If the task claims to reflect the current official repository-wide character, surface the remaining repository mismatch: `ART_PROMPTS_V2.md` calls the wax identity locked and V1 retired, while `GAME_DESIGN.md` contains both an addendum resolving a prior parked status after an owner directive and an art section still describing V2 identity work as parked. The current user rebrief selects Profile A for this package, but no repository files have been changed. Do not state that the repo has been reconciled or migrated.
+6. The repository was reconciled to this pack on 2026-12-21 (`docs/RETIRED-FEATURES.md` R-2): `ART_PROMPTS_V2.md` and `ART_PROMPTS.md` were removed, and `docs/GAME_DESIGN.md` §9, `docs/ART-DIRECTION.md` and `docs/RETIRED-FEATURES.md` now point to this pack (Profile `OWNER-REBRIEF-A`) as the canonical mascot identity. The in-game Canvas player stays Profile C.
 
 ## Profile registry — never hybridize
 
@@ -29,9 +29,9 @@ Use only when the task explicitly says to follow the owner's four-phase brief.
 - Orange/brown modular utility backpack carrying a tiny companion blockbot.
 - Friendly, compact toy proportions; soft studio lighting; clean, readable silhouette.
 - Avoid white/gray shell, blue/black faceplate, generic humanoid android, chrome, smooth glossy robot, pixel art, omitted companion/backpack, or unbanded towers.
-- Approval status: selected by the owner's current four-phase rebrief for this package. Repository documents remain unreconciled; do not claim a repo-wide migration.
+- Approval status: selected by the owner's four-phase rebrief for this package; repository documents were reconciled on 2026-12-21 (RETIRED-FEATURES R-2).
 
-### Profile B — wax-creature identity in repository `ART_PROMPTS_V2.md`
+### Profile B — wax-creature identity in removed `ART_PROMPTS_V2.md` (RETIRED-FEATURES R-2)
 
 Use only after owner explicitly selects it for the deliverable.
 
@@ -56,7 +56,7 @@ Use only when asked to preserve or document the current in-game player renderer.
 Use only when owner explicitly requests restoration of that old direction and labels it legacy.
 
 - Legacy concept uses a rounded lime shell/body, thick dark outlines, oversized glowing square lime glasses, stubby limbs and a small candle-flame antenna.
-- `ART_PROMPTS_V2.md` explicitly says this V1 blockbot line is retired; do not use it for new canon by default.
+- The removed `ART_PROMPTS_V2.md` (see RETIRED-FEATURES R-2) explicitly said this V1 blockbot line is retired; do not use it for new canon by default.
 - Do not confuse this profile with Profile A: Profile A's cream shell/teal faceplate/twin lime-banded towers/backpack is a different specification.
 
 ## Product visual system — fixed across profiles

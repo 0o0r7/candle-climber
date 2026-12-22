@@ -1,6 +1,6 @@
 # docs/ — what to read
 
-> Index refreshed 2026-10-15 (public-repo hygiene pass). Internal strategy,
+> Index refreshed 2026-12-23 (public-repo hygiene pass). Internal strategy,
 > ecosystem intel and owner-facing status documents live in the project's
 > **private archive** — this index lists only the public, product-facing docs.
 
@@ -21,6 +21,10 @@
 | Input/UX research behind the engine feel | [`PLATFORMER-UX-RESEARCH.md`](PLATFORMER-UX-RESEARCH.md) |
 | Review gates for every PR | [`PR-CHECKLIST.md`](PR-CHECKLIST.md) |
 | Persian glossary for chat | [`GLOSSARY-FA.md`](GLOSSARY-FA.md) |
+| Framer `/showcase` variant — state, structure, open work | [`FRAMER-VARIANT.md`](FRAMER-VARIANT.md) |
+| Framer platform knowledge base (parked infra) | [`FRAMER-INFRASTRUCTURE.md`](FRAMER-INFRASTRUCTURE.md) |
+| `/showcase` canonical copy (source for the Next.js port) | [`SHOWCASE-COPY.md`](SHOWCASE-COPY.md) |
+| Framer CMS collections seeded for `/showcase` | [`SHOWCASE-CMS-SEED.md`](SHOWCASE-CMS-SEED.md) |
 
 ### Language policy
 

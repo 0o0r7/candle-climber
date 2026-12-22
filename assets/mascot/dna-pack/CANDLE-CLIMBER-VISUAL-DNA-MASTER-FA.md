@@ -15,17 +15,17 @@
 
 | پروفایل | شواهد موجود | وضعیت و مجوز استفاده |
 |---|---|---|
-| **A — Blockbot مطابق چهار فاز ارسالی مالک** | مشخصات ارسالی مالک: پوستهٔ کرم/شنی، faceplate سبزآبی، چشم مربع مشکی، دو برجک تیره با نوار لیمویی، کولهٔ نارنجی/قهوه‌ای و همراه کوچک؛ استایل اسباب‌بازی سه‌بعدی مکعبی. تصاویر آرشیو با این زبان کلی سازگارند. | **برای همین بسته با فرمان صریح مالک انتخاب شده است.** پیشوند `OWNER-REBRIEF-A` را ثبت کنید. این هویت هنوز در فایل‌های repo تثبیت نشده و با V1 در `ART_PROMPTS.md` نیز دقیقاً یکی نیست. |
-| **B — Wick V2 مومی** | `ART_PROMPTS_V2.md` می‌گوید نسخهٔ blockbot بازنشسته است و V2 منبع یگانه است: یک تودهٔ مومی سبز جنگلی، لبهٔ ذوب‌شده، فتیلهٔ سیاه خمیده با شعلهٔ لیمویی، چشم‌های لیمویی حک‌شده، اندام‌های کوتاه، حالت liquidated زغالی/مرجانی. [1] | **در سند V2 «LOCKED» و V1 «RETIRED» نامیده شده است.** این سند همچنان در repo وجود دارد، اما برای deliverableهای این بسته، re-brief جدید مالک پروفایل A را انتخاب کرده است. فایل مخزن خودبه‌خود با این بسته تغییر نکرده است. |
+| **A — Blockbot مطابق چهار فاز ارسالی مالک** | مشخصات ارسالی مالک: پوستهٔ کرم/شنی، faceplate سبزآبی، چشم مربع مشکی، دو برجک تیره با نوار لیمویی، کولهٔ نارنجی/قهوه‌ای و همراه کوچک؛ استایل اسباب‌بازی سه‌بعدی مکعبی. تصاویر آرشیو با این زبان کلی سازگارند. | **برای همین بسته با فرمان صریح مالک انتخاب شده است.** پیشوند `OWNER-REBRIEF-A` را ثبت کنید. این هویت در 2026-12-21 در فایل‌های repo تثبیت شد (`GAME_DESIGN.md` §9، `ART-DIRECTION.md`، `RETIRED-FEATURES.md` R-2) و با V1 قدیمی در `ART_PROMPTS.md` (حذف‌شده) نیز دقیقاً یکی نیست. |
+| **B — Wick V2 مومی** | `ART_PROMPTS_V2.md` می‌گوید نسخهٔ blockbot بازنشسته است و V2 منبع یگانه است: یک تودهٔ مومی سبز جنگلی، لبهٔ ذوب‌شده، فتیلهٔ سیاه خمیده با شعلهٔ لیمویی، چشم‌های لیمویی حک‌شده، اندام‌های کوتاه، حالت liquidated زغالی/مرجانی. [1] | **در سند V2 «LOCKED» و V1 «RETIRED» نامیده شده است.** این سند در 2026-12-21 از repo حذف شد (`RETIRED-FEATURES.md` R-2)، اما برای deliverableهای این بسته، re-brief جدید مالک پروفایل A را انتخاب کرده است. |
 | **C — بازیکن رویه‌ایِ بازیِ فعلی** | `src/game/cc/render.ts` بازیکن کوچک بازی را با بدن خاکستری تیرهٔ 34×28، headband قهوه‌ای، عینک مربع لیمویی، پاهای کوتاه و شال مرجانی رسم می‌کند. `render-v2.ts` نیز همان شخصیت رویه‌ای را حفظ می‌کند. [4][5] | **واقعیت پیاده‌سازی بازی/placeholder فعلی، نه مجوز بازطراحی ماسکات بازاریابی.** برای درخواست «همان رندر فعلی بازی» این پروفایل را حفظ کنید؛ ظاهر آن را با پروفایل A یا B جایگزین نکنید. |
 | **D — Blockbot قدیمی در ART_PROMPTS.md** | پرامپت V1 از بدنهٔ جعبه‌ای لیمویی، عینک مربع و آنتن شعله‌ای حرف می‌زند. سند V2 همان خط blockbot را بازنشسته می‌داند. [1][6] | **قدیمی/بازنشسته برای تولید جدید، مگر آنکه مالک صریحاً احیایش کند.** این را با پروفایل A یکی نگیرید؛ مشخصات ارسالی مالک در چند جزئیات تفاوت دارند. |
 
-تعارض فقط یک اختلاف واژگانی نیست: `GAME_DESIGN.md` می‌گوید هویت V2 تا re-brief مالک متوقف بوده و blockbot رویه‌ای در بازی ship شده است؛ addendum همان سند از «حل‌شدن PARKED» می‌گوید، در حالی که بخش art direction هنوز از V2 identity workِ parked سخن می‌گوید. `ART_PROMPTS_V2.md` نیز خودش را source of truth می‌نامد و V1 را retired اعلام می‌کند. درخواست فعلی مالک («استفاده از ۴ فاز ارسالی») همان re-brief لازم برای این بسته است و پروفایل A را برای deliverableهای آن انتخاب می‌کند؛ با این‌حال کد و اسناد repo هنوز به‌روزرسانی نشده‌اند. سه نوع حقیقت را با هم قاطی نکنید. [1][2][4][5]
+تعارض فقط یک اختلاف واژگانی نیست: `GAME_DESIGN.md` می‌گوید هویت V2 تا re-brief مالک متوقف بوده و blockbot رویه‌ای در بازی ship شده است؛ addendum همان سند از «حل‌شدن PARKED» می‌گوید، در حالی که بخش art direction هنوز از V2 identity workِ parked سخن می‌گوید. `ART_PROMPTS_V2.md` نیز خودش را source of truth می‌نامد و V1 را retired اعلام می‌کند. درخواست فعلی مالک («استفاده از ۴ فاز ارسالی») همان re-brief لازم برای این بسته است و پروفایل A را برای deliverableهای آن انتخاب می‌کند؛ کد و اسناد repo در 2026-12-21 به‌روزرسانی شدند (`RETIRED-FEATURES.md` R-2). سه نوع حقیقت را با هم قاطی نکنید. [1][2][4][5]
 
 ### قانون انتخاب هویت قبل از کار
 
-- برای deliverableهای این بسته، پروفایل پیش‌فرضِ انتخاب‌شده `OWNER-REBRIEF-A` است: همان Blockbot کرم/faceplate سبزآبی/برجک‌های نوارلیمی/کوله و همراهِ تعریف‌شده در چهار فاز. برچسب وضعیت: `owner-rebrief-approved-for-this-package; repository-docs-not-reconciled`.
-- اگر تسک صریحاً دربارهٔ player فعلی داخل بازی است، از پروفایل C و کد همان commit استفاده کنید؛ اگر صریحاً V2 مومی/legacy را می‌خواهد، از مالک/تسک تأیید روشن برای تغییر profile بگیرید. اگر درخواست فقط «canon جاری repo» می‌گوید، اختلاف اسناد را گزارش کنید و ادعا نکنید که اسناد مخزن عوض شده‌اند.
+- برای deliverableهای این بسته، پروفایل پیش‌فرضِ انتخاب‌شده `OWNER-REBRIEF-A` است: همان Blockbot کرم/faceplate سبزآبی/برجک‌های نوارلیمی/کوله و همراهِ تعریف‌شده در چهار فاز. برچسب وضعیت: `owner-rebrief-approved-for-this-package; repository-docs-reconciled-2026-12-21`.
+- اگر تسک صریحاً دربارهٔ player فعلی داخل بازی است، از پروفایل C و کد همان commit استفاده کنید؛ اگر صریحاً V2 مومی/legacy را می‌خواهد، از مالک/تسک تأیید روشن برای تغییر profile بگیرید. اگر درخواست فقط «canon جاری repo» می‌گوید، همین بسته (پروفایل A) مرجع است؛ اسناد مخزن در 2026-12-21 با آن هماهنگ شدند (`RETIRED-FEATURES.md` R-2).
 - اگر درخواست دربارهٔ «شخصیت فعلی داخل بازی / canvas player» است، پروفایل C را از کد همان commit بررسی و حفظ کنید.
 - اگر کاربر دقیقاً خروجی legacy را می‌خواهد، فقط با تأیید او از D استفاده کنید و آن را legacy علامت بزنید.
 - پس از انتخاب، شناسهٔ پروفایل و نسخه را در نام فایل، متادیتا، prompt و گزارش QA بنویسید. تغییر پروفایل، تغییر طراحی محسوب می‌شود و نیازمند تأیید جدید است.
@@ -122,7 +122,7 @@
 ```text
 TASK: Create [asset type] for Candle Climber.
 SELECTED_PROFILE: OWNER-REBRIEF-A (unless the current user explicitly overrides it)
-PROFILE_APPROVAL: owner-rebrief-approved-for-this-package; repository-docs-not-reconciled
+PROFILE_APPROVAL: owner-rebrief-approved-for-this-package; repository-docs-reconciled-2026-12-21
 
 IDENTITY LOCK — preserve exactly the selected profile's canonical silhouette, proportions, face/faceplate, materials, colors, signature details, companion/props, and state rules. Do not borrow traits from any competing Wick profile.
 [PASTE THE SELECTED PROFILE'S COMPLETE LOCKED SPEC HERE]
@@ -225,18 +225,18 @@ Before acceptance, compare the output with the reference and selected profile ch
 
 ## وضعیت بعدی و حاکمیت نسخه
 
-برای این بسته انتخاب مالک روشن است: `SELECTED_PROFILE=OWNER-REBRIEF-A`. قبل از هر نسل/تولید جدید با همین بسته، همان Profile A را اجرا کنید و شناسه و وضعیت را در فایل ثبت نمایید. مرحلهٔ جداگانهٔ نگهداری repo ــ اصلاح `ART_PROMPTS_V2.md`، بخش §9 در `GAME_DESIGN.md` و هر سند/کدی که باید به‌روز شود ــ هنوز انجام نشده است. تا وقتی آن تغییر نسخه‌ای در repo ثبت و review نشده، فقط بگویید «انتخاب مالک برای این بسته»، نه «تمام repo به پروفایل A مهاجرت کرده است». تصویر anchor و turnaround تأییدشدهٔ Profile A را بعداً به‌عنوان مرجع بصری واحد ضمیمه کنید.
+برای این بسته انتخاب مالک روشن است: `SELECTED_PROFILE=OWNER-REBRIEF-A`. قبل از هر نسل/تولید جدید با همین بسته، همان Profile A را اجرا کنید و شناسه و وضعیت را در فایل ثبت نمایید. مرحلهٔ نگهداری repo ــ حذف `ART_PROMPTS_V2.md`/`ART_PROMPTS.md`، اصلاح بخش §9 در `GAME_DESIGN.md` و سایر اسناد/کد ــ در 2026-12-21 انجام شد (`RETIRED-FEATURES.md` R-2). تصویر anchor و turnaround تأییدشدهٔ Profile A را بعداً به‌عنوان مرجع بصری واحد ضمیمه کنید.
 
 ## منابع و ارجاعات
 
 ### منابع رسمی مخزن
 
-[1]: https://github.com/0o0r7/candle-climber/blob/main/docs/ART_PROMPTS_V2.md "ART PROMPTS V2 — Wick Identity Lock"
+[1]: https://github.com/0o0r7/candle-climber/blob/main/docs/RETIRED-FEATURES.md "Retired features — R-2 records the removal of ART_PROMPTS_V2.md"
 [2]: https://github.com/0o0r7/candle-climber/blob/main/docs/GAME_DESIGN.md "GAME DESIGN — Candle Climber"
 [3]: https://github.com/0o0r7/candle-climber/blob/main/docs/ART-DIRECTION.md "ART DIRECTION — from candlesticks to a world"
 [4]: https://github.com/0o0r7/candle-climber/blob/main/src/game/cc/render.ts "Current procedural game renderer"
 [5]: https://github.com/0o0r7/candle-climber/blob/main/src/game/cc/render-v2.ts "V2 Canvas renderer and player render"
-[6]: https://github.com/0o0r7/candle-climber/blob/main/docs/ART_PROMPTS.md "Legacy master image prompts"
+[6]: https://github.com/0o0r7/candle-climber/blob/main/docs/RETIRED-FEATURES.md "Retired features — R-2 records the removal of ART_PROMPTS.md"
 [7]: https://github.com/0o0r7/candle-climber/blob/main/docs/README.md "Public documentation source-of-truth index"
 [8]: https://github.com/0o0r7/candle-climber/tree/main/assets/mascot "Official mascot asset directory"
 

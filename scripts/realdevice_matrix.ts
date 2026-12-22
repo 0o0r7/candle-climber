@@ -23,9 +23,9 @@
  * results_home_affordance, sentry_sdk_loaded, no_severe_console_errors.
  * Desktop swaps mobile_rush_button for pause_toggle + adds landing_surface.
  *
- * Evidence: qa/realdevice/matrix-<label>/rd-*.png +
- *           qa/realdevice/report-matrix-<label>-<stamp>.json +
+ * Evidence: qa/realdevice/report-matrix-<label>-<stamp>.json +
  *           qa/realdevice/report-matrix-SUMMARY-<stamp>.json
+ *           (rd-*.png screenshots are local run artifacts, not committed since 2026-12-21)
  *
  * Run:  bun scripts/realdevice_matrix.ts
  * Env:  GAME_URL (default prod /play), QA_OUT (default qa/realdevice),

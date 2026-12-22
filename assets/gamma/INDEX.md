@@ -7,14 +7,16 @@ file shows is documented below, and the full machine-readable mapping (source UR
 dimensions, bytes, fetch timestamp) lives in [`manifest.json`](manifest.json).
 
 > **Mirror pruned 2026-12-21:** the local image files were removed to reduce repo size;
-> every file is still fetchable from its CDN `source` link in the tables below.
+> every file is still fetchable from its CDN `source` link in the tables below. The
+> original mirror paths recorded in `manifest.json` are historical — those local files
+> no longer exist on disk.
 
-| Batch | Path | Files |
+| Batch | Original mirror path (pruned) | Files |
 |---|---|---|
-| Halloween poster set (13) | [`p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7/`](p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7) | see table 1 |
-| Wick mascot character sheet v1 (P2) | [`p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/`](p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx) | see table 2 |
-| Mascot model & pose sheets (26) | [`7oeyyy25zk87ga5/design-anything/01M4QX9H0F3H1GJPV6H950YYM9/`](7oeyyy25zk87ga5/design-anything/01M4QX9H0F3H1GJPV6H950YYM9) | see table 3 |
-| Key art / promo banners (4) | [`7oeyyy25zk87ga5/generated-images/`](7oeyyy25zk87ga5/generated-images) | see table 4 |
+| Halloween poster set (13) | `p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7/` | see table 1 |
+| Wick mascot character sheet v1 (P2) | `p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/` | see table 2 |
+| Mascot model & pose sheets (26) | `7oeyyy25zk87ga5/design-anything/01M4QX9H0F3H1GJPV6H950YYM9/` | see table 3 |
+| Key art / promo banners (4) | `7oeyyy25zk87ga5/generated-images/` | see table 4 |
 
 Poster numbering (#01–#13) follows the owner’s shared link order; **#12 “DEATH CARD
 SPECIAL” is the selected hero poster**.
@@ -41,7 +43,7 @@ SPECIAL” is the selected hero poster**.
 
 | File (CDN name) | What it is | Dims | Size | Source |
 |---|---|---|---|---|
-| `z12g1KZlbHnYpqx7UV4De.jpg` | Legacy Wick V2 wax-creature character sheet v1 (retired identity — canonical mascot is the DNA pack at `assets/mascot/dna-pack/`, Profile OWNER-REBRIEF-A). | 2048×2048 | 198 KB | [source](https://cdn.gamma.app/p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/z12g1KZlbHnYpqx7UV4De.jpg) |
+| `z12g1KZlbHnYpqx7UV4De.jpg` | Legacy Wick V2 wax-creature character sheet v1 (retired identity — canonical mascot is the DNA pack at assets/mascot/dna-pack/, Profile OWNER-REBRIEF-A). | 2048×2048 | 198 KB | [source](https://cdn.gamma.app/p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/z12g1KZlbHnYpqx7UV4De.jpg) |
 
 ## Table 3 — Mascot model & pose sheets (beige wick-eared mascot, 1024×1024)
 

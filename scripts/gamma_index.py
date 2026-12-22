@@ -3,7 +3,7 @@
 import json
 import pathlib
 
-ROOT = pathlib.Path("/home/z/my-project")
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 G = ROOT / "assets" / "gamma"
 man = json.loads((G / "manifest.json").read_text())
 
@@ -80,12 +80,17 @@ CDN** (opaque IDs) so every file here matches the link list the owner has; what 
 file shows is documented below, and the full machine-readable mapping (source URL,
 dimensions, bytes, fetch timestamp) lives in [`manifest.json`](manifest.json).
 
-| Batch | Path | Files |
+> **Mirror pruned 2026-12-21:** the local image files were removed to reduce repo size;
+> every file is still fetchable from its CDN `source` link in the tables below. The
+> original mirror paths recorded in `manifest.json` are historical — those local files
+> no longer exist on disk.
+
+| Batch | Original mirror path (pruned) | Files |
 |---|---|---|
-| Halloween poster set (13) | [`p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7/`](p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7) | see table 1 |
-| Wick mascot character sheet v1 (P2) | [`p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/`](p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx) | see table 2 |
-| Mascot model & pose sheets (26) | [`7oeyyy25zk87ga5/design-anything/01M4QX9H0F3H1GJPV6H950YYM9/`](7oeyyy25zk87ga5/design-anything/01M4QX9H0F3H1GJPV6H950YYM9) | see table 3 |
-| Key art / promo banners (4) | [`7oeyyy25zk87ga5/generated-images/`](7oeyyy25zk87ga5/generated-images) | see table 4 |
+| Halloween poster set (13) | `p2vb9jo89yaezxo/design-anything/01M644BHF8FATDHH5MBAFQACJ7/` | see table 1 |
+| Wick mascot character sheet v1 (P2) | `p2vb9jo89yaezxo/design-anything/AoZDx5HwiZwLKOmuNctFx/` | see table 2 |
+| Mascot model & pose sheets (26) | `7oeyyy25zk87ga5/design-anything/01M4QX9H0F3H1GJPV6H950YYM9/` | see table 3 |
+| Key art / promo banners (4) | `7oeyyy25zk87ga5/generated-images/` | see table 4 |
 
 Poster numbering (#01–#13) follows the owner’s shared link order; **#12 “DEATH CARD
 SPECIAL” is the selected hero poster**.

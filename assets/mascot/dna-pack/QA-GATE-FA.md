@@ -1,6 +1,6 @@
 # دروازهٔ QA هویت بصری Candle Climber
 
-این چک‌لیست را کنار prompt و تصویر/کد ارسالی به بازبین بدهید. وقتی همین بسته مبنای کار است، مقدار پیش‌فرض `profile_id=OWNER-REBRIEF-A` و `approval_state=owner-rebrief-approved-for-this-package; repository-docs-not-reconciled` است. اگر تسک پروفایل دیگری را صریحاً انتخاب می‌کند، آن را جدا ثبت کنید؛ اگر profile/approval نامشخص است، نتیجه **BLOCKED / نیازمند انتخاب مالک** است، نه PASS.
+این چک‌لیست را کنار prompt و تصویر/کد ارسالی به بازبین بدهید. وقتی همین بسته مبنای کار است، مقدار پیش‌فرض `profile_id=OWNER-REBRIEF-A` و `approval_state=owner-rebrief-approved-for-this-package; repository-docs-reconciled-2026-12-21` است. اگر تسک پروفایل دیگری را صریحاً انتخاب می‌کند، آن را جدا ثبت کنید؛ اگر profile/approval نامشخص است، نتیجه **BLOCKED / نیازمند انتخاب مالک** است، نه PASS.
 
 ## حکم نهایی
 
