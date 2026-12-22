@@ -47,6 +47,11 @@ const nextConfig: NextConfig = {
       }
     : {}),
   reactStrictMode: false,
+  // `next upgrade --agent=security` handoff (2026-12-22): keeps the security
+  // upgrade agent opt-in recorded in config.
+  experimental: {
+    agentUpgrade: "security",
+  },
   // Emit client-side source maps so @sentry/nextjs can upload them (Next 16
   // does NOT emit .map for client chunks by default — without this the Sentry
   // upload ran with 0 client files and stack traces were minified).
