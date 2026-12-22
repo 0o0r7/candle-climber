@@ -152,14 +152,19 @@ Nothing beyond this list is needed for the current build.
 Owner created the Sentry account + admin token (`sntryu_…`); I did the rest end-to-end.
 
 - **Org** `james-thomas-st` (region us) · **Project** `candle-climber` (`javascript-nextjs`,
-  created via API) · DSN public: `https://059663a5fc68fe45cbcf425ebaaea26e@o4512112704028672.ingest.us.sentry.io/4512177773608960`
+  created via API) · DSN public: `https://3042ade60e45504cc248225a20382f93@o4512112704028672.ingest.us.sentry.io/4512616361426944`
+  *(2026-12-21: the original project/DSN `…4512177773608960` was deleted and returned 403;
+  re-created as project `4512616361426944` and the DSN was updated in all three Sentry
+  configs — see the quota guard below.)*
 - **SDK** `@sentry/nextjs@11.1.0` — init split by runtime:
   `src/instrumentation.ts` (node/edge register + `onRequestError`),
   `src/instrumentation-client.ts` (client init + `onRouterTransitionStart`),
   `src/sentry.{server,edge}.config.ts`. `next.config.ts` wrapped with
   `withSentryConfig` from `@sentry/nextjs/config` (v11 moved it out of the root export).
-- **Sampling**: traces 10% · Session Replay **on-error 100% / session 0%** (canvas is not
-  recorded; DOM UI is) · privacy: `dataCollection: { userInfo: false, cookies: false }`.
+- **Sampling (errors only, 2026-12-22)**: `tracesSampleRate: 0`, no browser tracing, no
+  Session Replay · privacy: `dataCollection: { userInfo: false, cookies: false }`.
+  (Changed from traces 10% / replay on-error 100% to stay inside the Student Team
+  50K-errors/month quota.)
 - **Boundaries**: `src/app/global-error.tsx` reports render-fatal errors (SUMMIT LOST UI).
 - **Probe**: `GET /api/debug-sentry` (hint) / `?go=1` (sends one info event, returns
   `event_id`) — works on every deploy for instant pipeline checks.
@@ -183,11 +188,19 @@ Owner created the Sentry account + admin token (`sntryu_…`); I did the rest en
   and probe event from PROD on release `c8b8301c…` → issue `CANDLE-CLIMBER-1`,
   symbolicated frame `src/app/api/debug-sentry/route.ts`, release attribution exact.
 - **Secrets**: auth token lives only in gitignored `.env` (never commit; rotate if leaked).
-- **TODO (UI-only, API refused)**: DSN key hardening — allowedDomains + rate limit under
-  Project → Settings → Client Keys (2 minutes, non-blocking).
-  *(Annotated 2026-10-13: owner = the owner (Sentry dashboard is owner-only); trigger =
-  next owner Sentry session; non-blocking for delivery — server-side event injection is
-  already gated (`/api/debug-sentry` returns 404 on production unless `DEBUG_SENTRY=on`).)*
+- **Quota guard (2026-12-22)**: Student Team quota = 50K errors/month; 60% = 30,000.
+  - **Warning**: Metric Monitor `Sentry error quota 60% pace (1,000/day)` (id `11362189`)
+    — `count()` of `error` events over a rolling 24h window: warning at ≥1,000/day
+    (= 30,000/month), critical at ≥2,000/day. Linked Alert workflow `6556655` emails the
+    owner (`user:4994983`) when the monitor fires. Sentry metric windows cap at 24h, so
+    the monitor tracks the 60%-quota daily pace, not a calendar-month total — check the
+    monthly total in Sentry → Stats / Usage & billing.
+  - **Hard stop at 60% is NOT available**: Sentry's DSN client-key rate limiting is
+    Business/Enterprise-only (docs: pricing/quotas/manage-event-stream-guide); on the
+    Student Team plan the API returns `rateLimit: null` after update attempts
+    (2026-12-22). Do not assume events stop at 60% — the alert is the only guard.
+  - Server-side event injection stays gated (`/api/debug-sentry` returns 404 on
+    production unless `DEBUG_SENTRY=on`).
 
 ## 5. ENV VAR MANIFEST — names only, for coding agents (added 2026-10-06)
 
