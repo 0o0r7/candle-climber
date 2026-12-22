@@ -76,7 +76,8 @@ owner-approved Visual DNA pack (Profile `OWNER-REBRIEF-A`) at
   (cream/sand blockbot, teal faceplate, dark towers with lime stripes, orange/brown
   backpack + small companion), so the V2 document contradicted canon.
 - Removed `docs/ART_PROMPTS.md` — legacy V1 blockbot prompt doc (lime body / square
-  glasses) whose details differ from Profile A and which had no remaining references.
+  glasses) whose details differ from Profile A. (The DNA pack master doc still cites
+  both removed prompt docs as historical evidence; those references are archival.)
 - Removed the 26 archive PNGs under `assets/mascot/` — 1024×1024 RGB without alpha
   (checkerboard baked into pixels; several are multi-pose collages). Their original
   names are recorded in the DNA pack's `official-mascot-manifest.json`.

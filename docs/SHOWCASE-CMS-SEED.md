@@ -55,5 +55,5 @@ Fields: `Term` (string), `Definition` (string). Slug prefix: `glossary/`.
 ## Re-seeding
 
 The canonical content is the two tables above (this file is the source of truth).
-The seeding script lives in the assistant workspace (`scripts/framer-lab/framer-cms.mjs`)
-and is idempotent by slug; items can also be edited by hand in the Framer CMS panel.
+The seeding script lived in the assistant workspace (not tracked in this repo) and is
+idempotent by slug; items can also be edited by hand in the Framer CMS panel.

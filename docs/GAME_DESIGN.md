@@ -3,8 +3,11 @@
 > §4 score cap is now `MAX_SCORE_PER_CANDLE = 175` (P3.6, was 70);
 > §5 stocks shipped 2026-09-30 (Yahoo/stooq + on-chain anchor) and the 2026-10-12
 > council added LAUNCHPAD + STOCKS as first-class modes (CRYPTO/STOCKS/LAUNCHPAD,
-> `f0d3a3b`); §7 D4–D9 shipped; §9 mascot PARKED was resolved by the owner
-> 2026-10-02 (roster shipped P3.11–P3.14); the partner hold-to-list lane and its
+> `f0d3a3b`); §7 D4–D9 shipped (the §7 roadmap is the original v1 plan — the
+> $WICK token launched on the VibeVibe testnet 2026-10-05, see README/TRUTH-TABLE);
+> §9 mascot: the P3.11–P3.14 character-selection roster shipped 2026-10-02 and was
+> RETIRED 2026-10-15 (docs/RETIRED-FEATURES.md R-1); canonical mascot identity is the
+> Visual DNA pack (R-2); the partner hold-to-list lane and its
 > gates are specified in the partner-lane design doc (private archive).
 
 # GAME DESIGN — Candle Climber
@@ -48,7 +51,7 @@ physics (60 Hz) — feel is prioritized over feature count (see the original pro
 - Multiplier: green-candle streaks (combo breaks on red or idle).
 - Persistence: local best + global leaderboard (`POST /api/leaderboard`).
 - Display: score chip in JetBrains Mono; death card shows score, symbol, date, rank.
-- Anti-cheat (server-side): score ≤ candles × 70 (physically reachable), name/date
+- Anti-cheat (server-side): score ≤ candles × 175 (MAX_SCORE_PER_CANDLE, P3.6), name/date
   sanitizing, per-IP rate limit (20/min), score cap 10M.
 
 ## 4b. Daily Mutations (shipped, D8–9 pulled forward)
@@ -63,6 +66,7 @@ One mutation per UTC date, derived from the same seed string as the level
 | heavy | WHALE HOUR | gravity ×1.28, jump ×1.1 — heavy |
 | rush | HIGH VOLUME | camera speed ×1.22 — fast scroll |
 | fragile | PAPER HANDS | crumble time 0.26s → 0.15s |
+| rain | CANDLE RAIN | decor-only falling-candle layer (no physics change) |
 
 Mutations show on the ready screen banner + HUD chip (non-clean only) and are
 stamped on the Death Card.

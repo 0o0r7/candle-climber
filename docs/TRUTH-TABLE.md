@@ -10,7 +10,7 @@
 >
 > ```bash
 > bun scripts/verify-feeds.ts        # live official-feed connection test (exit 0/1/2)
-> bun test                           # 42 test files / 530+ tests, zero network
+> bun test                           # 56 test files / 629 tests, zero network
 > ```
 
 ## Status vocabulary
@@ -44,7 +44,7 @@
 | 15 | Airdrop **weights**: streak-based, wallet-linked ledger | economy spec §7 (private archive) | `src/lib/weights.ts` (pure, no I/O) + `src/lib/weights-store.ts` + `test/weights.test.ts` | ✅ VERIFIED as a mechanism — **eligibility for any distribution is NOT established** |
 | 16 | Testnet incentive pool is 5% of supply, discretionary | official platform announcements (2026-10-07) | Primary source = platform docs/legal terms | 📄 OFFICIAL — discretionary, no entitlement implied |
 | 17 | Live at https://candle-climber.vercel.app | README | HTTP 200 re-checked 2026-10-14 (HTTP 200 live) (external deployment, outside this sandbox) | ✅ VERIFIED |
-| 18 | QA: 450+ headless sim rounds + live emulated device sessions, zero exceptions | README | `qa/visual-sweep` (30), `qa/realdevice` (11), `scripts/e2e-gamer-bot.ts`, 42 test files. The README's `scripts/qa-sim.ts` **does not exist** — the reference was stale and is corrected in this pass; the raw sim counter is not reproducible from the repo | 🟡 PARTIAL |
+| 18 | QA: 450+ headless sim rounds + live emulated device sessions, zero exceptions | README | `qa/visual-sweep` (3 JSON reports), `qa/realdevice` (50 report files), `scripts/e2e-gamer-bot.ts`, 56 test files. The README's `scripts/qa-sim.ts` **does not exist** — the reference was stale and is corrected in this pass; the raw sim counter is not reproducible from the repo | 🟡 PARTIAL |
 | 19 | Zero-cost infrastructure (GitHub Student Developer Pack) | README · INFRASTRUCTURE | `docs/INFRASTRUCTURE.md` — a plan document; per-service student-pack status is not verifiable here | 🟡 PARTIAL |
 | 24 | Three chart modes: CRYPTO / STOCKS / LAUNCHPAD with deterministic per-pool daily rotation | README (2026-10-13 refresh) | `src/game/cc/level-source.ts` (`cryptoRotation`/`stocksRotation`), `cc_mode_v2` migration + legacy deep-link compat; `test/modes.test.ts` (determinism, pool disjointness, no consecutive repeats, full-cycle reachability) | ✅ VERIFIED |
 | 25 | PARTNER lane: curated hold-to-list with a phase-aware gate and on-chain verification | partner-lane roadmap (private archive) | `src/lib/partner-{registry,verifier,threshold,store}.ts`; curve-phase gate = platform's own per-wallet max (19.6M WICK), graduated gate = 1.25 ETH at realizable DEX price; `test/partner-*.test.ts` | ✅ VERIFIED (mechanism; zero listings is the honest v0 state) |

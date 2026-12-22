@@ -1251,7 +1251,7 @@ button.cc-wallet-chip { cursor: pointer; }
 .cc-report-arrow { color: var(--cc-faint); width: 10px; flex: none; }
 .cc-report-toggle:hover .cc-report-arrow { color: var(--cc-lime); }
 
-/* ---- Visual-debt sweep 2026-10-02 (ledger: docs/VISUAL-DEBT.md, VD-1..VD-4) ----
+/* ---- Visual-debt sweep 2026-10-02 (ledger: internal visual-debt sweep, VD-1..VD-4; private archive) ----
    CSS-only; zero engine/gameplay impact (W5 untouched). Verified on prod via
    browser sweep at 412x915 + 1280x800 (qa/visual-sweep/*). */
 

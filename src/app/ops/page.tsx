@@ -205,7 +205,7 @@ export default async function OpsPage({
 
       <p style={{ color: "#777", fontSize: 12, marginTop: 32 }}>
         runbook: the internal runbook 2026-10-10-GRADUATION-RUNBOOK.md · laws: docs/ECONOMY-LAWS.md ·
-        metrics definitions: docs/ECONOMY-CHECKLIST.md (E4.2)
+        metrics definitions: internal ECONOMY-CHECKLIST E4.2 (private archive)
       </p>
     </main>
   );

@@ -4,7 +4,7 @@
   "branch": "main",
   "observed_commit": "924c56ad2969652dab2e1e033e992f045844972c",
   "selected_profile_for_this_package": "OWNER-REBRIEF-A",
-  "approval_state": "owner-rebrief-approved-for-this-package; repository-docs-not-reconciled",
+  "approval_state": "owner-rebrief-approved-for-this-package; repository-docs-reconciled-2026-12-21",
   "observed_total_png": 26,
   "inspection_summary": {
     "all_images_dimensions_px": "1024x1024",
@@ -13,7 +13,7 @@
     "visual_background_observation": "checkerboard is baked into sampled/overview asset pixels; do not assume real transparency from the PNG extension",
     "composition_observation": "many assets are composite pose/model-sheet collages; inspect each full-size file before using as a single pose"
   },
-  "identity_conflict": "The user explicitly selected the four-phase blockbot as the profile for this package. The archive appears consistent with a blockbot-style direction, while docs/ART_PROMPTS_V2.md declares a wax-creature V2 and docs/GAME_DESIGN.md has conflicting status notes. The repository itself has not been migrated; this package selection is not a claim that all tracked project sources now agree.",
+  "identity_conflict": "The user explicitly selected the four-phase blockbot as the profile for this package (OWNER-REBRIEF-A). The conflict with the legacy V2 wax-creature prompt doc was resolved on 2026-12-21: docs/ART_PROMPTS_V2.md and docs/ART_PROMPTS.md were removed and docs/GAME_DESIGN.md §9, docs/ART-DIRECTION.md and docs/RETIRED-FEATURES.md R-2 now point to this pack as the canonical mascot identity.",
   "assets": [
     {
       "filename": "mascot-action-with-baby.png",

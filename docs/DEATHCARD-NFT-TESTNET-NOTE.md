@@ -41,10 +41,10 @@ Architecture B (server minter) confirmed as the build path. Done today:
 - The deploy tx hash was lost to output truncation; recovered from the official explorer API (`explorer.testnet.chain.robinhood.com/api?module=account&action=txlist&address=<burner>` — the deterministic CREATE derivation (`recover-address.ts`) independently confirmed the same address). Note: historical-state `eth_getCode` is pruned on this RPC, so block-scanning is impossible — explorer or receipt lookups only.
 - `handover.ts` completed the interrupted sequence: provenance cross-check → setOwner → on-chain verify → record. Final state verified twice (script + raw curl).
 
-Next steps: claim route
-(`/api/deathcard/claim`: run-token + wallet-proof verification, archive/practice
-exclusion, Mongo idempotency, honest failure copy) → Death Card "MINT (TESTNET)"
-button → e2e real-browser mint proof.
+Claim route (shipped 2026-10-13): `/api/deathcard/claim` — run-token + wallet-proof
+verification, archive/practice exclusion, Mongo idempotency, honest failure copy;
+the Death Card "MINT (TESTNET)" button is wired in `GameCanvas` (see the header note
+above).
 
 ---
 

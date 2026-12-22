@@ -8,7 +8,7 @@
 
 [▶ PLAY](https://candle-climber.vercel.app/play) · [$WICK token (testnet)](https://testnet.vibevibe.fun/token/0xe2ce0be4e3d420c1e4b5c46493b3d5e03595216c) · [Architecture](#-architecture) · [Documentation](#-documentation)
 
-![tests](https://img.shields.io/badge/unit_tests-608%20passing-brightgreen)
+![tests](https://img.shields.io/badge/unit_tests-629%20passing-brightgreen)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js&logoColor=white)
 ![Bun](https://img.shields.io/badge/runtime-bun-f472b6?logo=bun&logoColor=white)
@@ -92,7 +92,7 @@ graph TB
 |---|---|
 | App | Next.js 16 (App Router, React 19, TypeScript strict) on Vercel |
 | Game | Canvas 2D, fixed-timestep physics, deterministic daily seeds |
-| Runtime | Bun (dev · test · scripts), 608 tests across 52 files |
+| Runtime | Bun (dev · test · scripts), 629 tests across 56 files |
 | Data | Binance klines (server proxy + fallbacks) · Chainlink AggregatorV3 reads |
 | Chain | viem-style raw `eth_call` JSON-RPC — keyless, no third-party key service |
 | DB | MongoDB Atlas (leaderboard, seasons, duels) |
@@ -141,14 +141,19 @@ caveat: cards minted before the image upgrade stay image-less forever —
 
 ## ✅ Engineering quality
 
-- **608 automated tests, all green** — unit + integration + economics +
+- **629 automated tests, all green** — unit + integration + economics +
   contract-model suites (`bun test`).
 - **8-profile real-browser matrix against production** — iPhone SE/13/15 Pro
-  Max, iPad mini/Air/Pro 12.9, Pixel 7, desktop Chrome: **97/97 checks PASS**,
-  artifacts committed under `qa/realdevice/`.
+  Max, iPad mini/Air/Pro 12.9, Pixel 7, desktop Chrome: **113/113 checks PASS**
+  in the consolidated run (`qa/realdevice/report-matrix-ALL-8-20261015.json`);
+  per-profile reports are committed under `qa/realdevice/` (screenshots pruned
+  2026-12-21). The matrix script now runs 12 checks per touch profile after the
+  R-1 roster retirement.
 - **LambdaTest real-device grid** — win11-chrome, win11-firefox + a **physical
-  Pixel 7**: session validates the full player path on every push to `main`
-  ([workflow](.github/workflows/realdevice.yml)).
+  Pixel 7**: weekly cron + manual dispatch
+  ([workflow](.github/workflows/realdevice.yml)); the real-device leg has
+  reported SKIP since 2026-10-19 (LambdaTest plan limitation), and the
+  Playwright device-matrix in `e2e.yml` covers the 8 profiles nightly.
 - **Security posture** — strict CSP with per-request nonces, Lighthouse
   a11y/SEO/best-practices 100 across landing/play/stats/partners, honest 503s,
   ops moderation gate.
@@ -178,7 +183,7 @@ caveat: cards minted before the image upgrade stay image-less forever —
 ```bash
 bun install            # bun >= 1.x
 bun run dev            # Next.js dev server on :3000
-bun test               # 608 tests
+bun test               # 629 tests
 bun run lint           # ESLint
 bunx tsc --noEmit      # type check
 bun scripts/verify-feeds.ts   # re-verify on-chain stock feeds

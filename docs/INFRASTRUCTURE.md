@@ -20,7 +20,7 @@
 | p3 (opt) | **Blockchair** | 100K free API requests | Multi-chain market data experiments (chain-data side quests) |
 | anytime | **1Password / Termius / GitLens** | Claim | Secrets hygiene + SSH + Git QoL for the owner |
 
-**Skip (rationale):** Clerk (wallet auth = Reown, no email auth needed), Datadog + New Relic
+**Skip (rationale):** Clerk (wallet auth = Privy embedded wallet since 2026-10-16; the WalletConnect/Reown flow was never built), Datadog + New Relic
 (Sentry covers it — avoid observability sprawl), Stripe $25 (payouts are onchain, no card flow),
 Camber GPU (no ML workload), Azure $100 (nothing needs it; Vercel+Atlas cover us; revisit if we
 ever need containers/VMs for game servers), .TECH/Name.com (Namecheap covers domain), feature
@@ -45,7 +45,7 @@ Ratings assume a small web3 game / web-app studio of 1–2 people.
 | Offer | Live terms | Verdict |
 |---|---|---|
 | MongoDB Atlas | $50 credits + Compass + University cert ($150) | ✅ p1 — leaderboard DB |
-| Clerk | Pro plan free while student | ⬜ (Reown wallet auth instead) |
+| Clerk | Pro plan free while student | ⬜ (Privy embedded-wallet auth instead) |
 | Supabase | **NOT in the Pack today** (free tier exists independently) | ⬜ unchanged |
 | Testmail | Essential plan free | 🔧 (API/email testing) |
 | Stripe | $25 fee-offset credits | ⬜ |
@@ -86,7 +86,7 @@ Ratings assume a small web3 game / web-app studio of 1–2 people.
 ### Security & productivity
 | Offer | Live terms | Verdict |
 |---|---|---|
-| 1Password | free while student | ✅ — store rotated GitHub PAT, Reown keys, Atlas creds |
+| 1Password | free while student | ✅ — store rotated GitHub PAT, Privy/Atlas creds, Sentry auth token |
 | Dashlane | Premium 6mo | ⬜ (1Password wins) |
 | Microsoft 365 | free/discounted incl. Copilot in Office | 🔧 owner's choice |
 | Notion | Education plan | 🔧 |
@@ -217,13 +217,16 @@ Owner created the Sentry account + admin token (`sntryu_…`); I did the rest en
 | `NEXT_PUBLIC_SITE_URL` | Vercel | Canonical OG/twitter metadata | Vercel |
 | `NEXT_PUBLIC_SENTRY_DSN` | Sentry (student Team) | Client error reporting (public by design) | `.env.local` + Vercel |
 | `SENTRY_AUTH_TOKEN` | Sentry | Build-time release + source-map upload | `.env.local` + Vercel |
-| `NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID` | WalletConnect Cloud free tier | E2 wallet layer (flag-off until then) | `.env.local` + Vercel |
-| `NEXT_PUBLIC_ROBINHOOD_RPC_URL` | public testnet RPC (no key) | P4.2 Balance Gate reads | Vercel (after E2) |
+| `NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID` | WalletConnect Cloud free tier | RESERVED — WalletConnect/Reown embedded flow not built | `.env.local` + Vercel |
+| `NEXT_PUBLIC_WALLET_ENABLED` | — (flag) | In-page injected-provider wallet lane; inert when absent | Vercel |
+| `NEXT_PUBLIC_PRIVY_APP_ID` | Privy (free tier) | 2026-10-16 embedded-wallet auth lane (public client id); absent = legacy injected lane | `.env.local` + Vercel |
+| `NEXT_PUBLIC_ROBINHOOD_RPC_URL` / `ROBINHOOD_RPC_URL` | public testnet RPC (no key) | Wallet/balance reads | Vercel |
+| `ROBINHOOD_MAINNET_RPC` / `ROBINHOOD_TESTNET_RPC` | public RPCs (no key) | W6 official stock-price read / testnet identity read | optional override |
 | `WICK_TOKEN_ADDRESS` | — (public on-chain value) | $WICK `0xE2cE…216c` (launch #5963) — committed in `.env.example` | — |
-| `NEXT_PUBLIC_WALLET_ENABLED` | — (flag) | Wallet layer inert when absent | Vercel (after E2 QA) |
-| `NEXT_PUBLIC_ACCESS_GATE` | — (flag) | Coming-soon shell ON when `on` | Vercel |
-| `ACCESS_KEYS` | — (generated) | Comma-separated tester keys; empty = gate fails OPEN | `.env.local` + Vercel |
-| `ACCESS_KEY_SECRET` | — (generated) | HMAC secret for signed tester cookie | `.env.local` + Vercel |
+| `OPS_TOKEN` | — (generated) | Moderation gate for `/ops` + score report | `.env.local` + Vercel |
+| `MINTER_KEY` | — (generated) | CCDC server minter EOA (local `~/.cc-minter-key` or Vercel env) | Vercel |
+| `WEIGHTS_FROZEN` / `GRADUATED` / `PAD_API_URL` | — (ops flags / public API) | E6.1 freeze window / E6.2 graduation gate | Vercel (graduation procedure only) |
+| `PARTNER_REGISTRY_JSON` / `WICK_ETH_PRICE` | — (config) | Partner lane allowlist / optional price override | Vercel |
 | `VERCEL_ENV` / `NEXT_PUBLIC_VERCEL_ENV` | Vercel platform | Runtime environment detection | auto — no action |
 
 ## 6. Framer.com — knowledge base & connection model (added 2026-11-04)
